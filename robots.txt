@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio.mysolucoesemti.com.br/sitemap.xml
