@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Matheus Cardoso — Portfólio</title>
-<meta name="description" content="Matheus Cardoso — Analista de Sistemas, Suporte e Implantação de ERP e Desenvolvedor Júnior. Projetos, casos reais e trajetória.">
+<meta name="description" content="Matheus Cardoso — Analista de Sistemas, Suporte e Implantação de ERP e Desenvolvedor Júnior. Produtos próprios: MY RMM, MY Ponto, MY Agenda, MY Leads e MY Play. Casos reais e trajetória.">
 <meta property="og:title" content="Matheus Cardoso — Portfólio">
-<meta property="og:description" content="Analista de Sistemas · Suporte e Implantação de ERP · Desenvolvedor Júnior. Produtos em C#/.NET 10 em produção: MY RMM e MY Ponto. Também PowerShell, Python, Kotlin e Docker.">
+<meta property="og:description" content="Analista de Sistemas · Suporte e Implantação de ERP · Desenvolvedor Júnior. Produtos próprios: MY RMM, MY Ponto, MY Agenda, MY Leads e MY Play, em C#/.NET 10, Python, Rust e Kotlin.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://portfolio.mysolucoesemti.com.br/">
 <meta property="og:locale" content="pt_BR">
@@ -41,7 +41,9 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:5
 .logo b{color:var(--neon)}
 nav ul{display:flex;gap:22px;list-style:none;font-size:14px}
 nav ul a{color:var(--mut)} nav ul a:hover{color:var(--neon)}
-@media(max-width:720px){nav ul{display:none}}
+@media(max-width:720px){nav .wrap{height:auto;padding-top:10px;flex-wrap:wrap}
+nav ul{width:100%;gap:0;overflow-x:auto;margin:0 -22px;padding:0 12px;width:calc(100% + 44px);white-space:nowrap;scrollbar-width:none}nav ul::-webkit-scrollbar{display:none}
+nav ul a{display:block;padding:11px 10px}section[id],header[id]{scroll-margin-top:96px}header{padding:48px 0}section{padding:48px 0}.contact{padding:28px 18px}.contact .raw{overflow-wrap:anywhere}}
 header{padding:84px 0 64px;position:relative;overflow:hidden}
 header:before{content:"";position:absolute;inset:0;background:
  radial-gradient(600px 300px at 85% 10%,rgba(134,227,58,.13),transparent 70%),
@@ -66,7 +68,7 @@ section{padding:64px 0;border-top:1px solid var(--line)}
 .sh{display:flex;align-items:baseline;gap:14px;margin-bottom:28px}
 .sh small{font:500 13px "IBM Plex Mono";color:var(--neon)}
 .sh h2{font-size:30px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(310px,100%),1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;transition:.2s;display:flex;flex-direction:column}
 .card:hover{border-color:rgba(134,227,58,.5);transform:translateY(-2px)}
 .card .ic{font:600 12px "IBM Plex Mono";color:var(--neon);margin-bottom:10px;letter-spacing:.5px}
@@ -115,10 +117,10 @@ footer b{color:var(--neon)}
   <div class="role">Analista de Sistemas · Suporte e Implantação de ERP · Desenvolvedor Júnior</div>
   <p class="lead">Formado em Análise e Desenvolvimento de Sistemas e cursando Engenharia de Software. Venho da infraestrutura, e hoje construo os sistemas que automatizam o trabalho que eu fazia: APIs, apps, automação e monitoramento, com deploy em Docker e Linux.</p>
   <div class="cta">
-    <a class="btn p" href="https://www.linkedin.com/in/matheuscardoso-dev">LinkedIn</a>
-    <a class="btn s" href="https://github.com/EngMatheusCardoso">GitHub</a>
+    <a class="btn p" href="https://wa.me/5517936198079?text=Ol%C3%A1%2C%20Matheus.%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar.">Conversar pelo WhatsApp</a>
+    <a class="btn s" href="https://www.linkedin.com/in/matheuscardoso-dev">LinkedIn</a>
     <a class="btn s" href="#projetos">Ver projetos</a>
-    <a class="btn s" href="#contato">Contato</a>
+    <a class="btn s" href="https://github.com/EngMatheusCardoso">GitHub</a>
   </div>
   <div class="stats">
     <div class="stat"><b>3+</b><span>anos em TI corporativa</span></div>
@@ -158,6 +160,41 @@ footer b{color:var(--neon)}
       <div class="chips"><span class="chip">C# / .NET 10</span><span class="chip">Blazor</span><span class="chip">PostgreSQL</span><span class="chip">Kotlin</span><span class="chip">Firebird</span><span class="chip">Docker</span></div>
     </div>
     <div class="card">
+      <div class="ic">// WEB · AGENDAMENTO</div>
+      <h3>MY Agenda <span class="badge">em produção</span></h3>
+      <p>Agenda, clientes e loja para barbearias e salões. Nasceu como o app de uma barbearia e virou plataforma para vários estabelecimentos.</p>
+      <ul>
+        <li>Página pública de agendamento por estabelecimento e painel feito para o celular</li>
+        <li>Dados separados por negócio no próprio banco (Row-Level Security)</li>
+        <li>Confirmação com a cliente pelo WhatsApp, com envio feito por uma pessoa</li>
+        <li>Link de uso único para criar senha nova, com a mesma resposta exista ou não a conta</li>
+      </ul>
+      <div class="chips"><span class="chip">FastAPI</span><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span></div>
+    </div>
+    <div class="card">
+      <div class="ic">// MÍDIA · 5 PLATAFORMAS</div>
+      <h3>MY Play <span class="badge">uso pessoal, em teste</span></h3>
+      <p>Player de mídia com um servidor só e apps nativos para TV, computador e celular. Meu laboratório de aplicativo multiplataforma.</p>
+      <ul>
+        <li>API em FastAPI com busca textual, contas e entrada na TV por código confirmado no celular</li>
+        <li>Apps em BrightScript (Roku), Rust (Windows), Kotlin (Android) e web (LG e navegador)</li>
+        <li>Coleta de tempo de abertura e falhas por aparelho, usada para escolher a melhor fonte</li>
+        <li>Atualização do app Windows conferida por SHA-256 e volta à versão anterior no servidor</li>
+      </ul>
+      <div class="chips"><span class="chip">FastAPI</span><span class="chip">Rust</span><span class="chip">Kotlin</span><span class="chip">BrightScript</span><span class="chip">SQLite</span><span class="chip">mpv</span></div>
+    </div>
+    <div class="card">
+      <div class="ic">// LGPD · WI-FI</div>
+      <h3>MY Leads <span class="badge">no ar</span></h3>
+      <p>Contatos de quem aceita receber promoções, captados no Wi-Fi de visitantes ou no site. O Wi-Fi conecta em um toque, com ou sem número.</p>
+      <ul>
+        <li>Guarda o texto exato que a pessoa aceitou e a versão dele</li>
+        <li>Link para sair da lista e painel em que cada dono vê só o próprio projeto</li>
+        <li>Portal de Wi-Fi em MikroTik e chave pública por projeto</li>
+      </ul>
+      <div class="chips"><span class="chip">FastAPI</span><span class="chip">SQLite</span><span class="chip">MikroTik Hotspot</span><span class="chip">LGPD</span></div>
+    </div>
+    <div class="card">
       <div class="ic">// AUTOMAÇÃO · DESKTOP</div>
       <h3>Console MSP <span class="badge">em uso</span></h3>
       <p>Ferramenta de técnico em PowerShell com interface WinForms, rodada direto do pendrive em qualquer Windows (inclusive Server e outros idiomas).</p>
@@ -195,12 +232,6 @@ footer b{color:var(--neon)}
       <div class="chips"><span class="chip">Python</span><span class="chip">REST</span><span class="chip">systemd</span><span class="chip">Caddy</span><span class="chip">WireGuard</span></div>
     </div>
     <div class="card">
-      <div class="ic">// WEB · AGENDAMENTO</div>
-      <h3>App de agendamento</h3>
-      <p>Agendamento online com vitrine de produtos e aviso ao dono pelo WhatsApp, feito para uma barbearia.</p>
-      <div class="chips"><span class="chip">Web</span><span class="chip">WhatsApp</span><span class="chip">Docker</span></div>
-    </div>
-    <div class="card">
       <div class="ic">// REDES</div>
       <h3>Failover de links</h3>
       <p>Failover recursivo em MikroTik com monitoramento de DNS públicos por link, limpeza de conexões na troca e log persistente. Testado com failback automático.</p>
@@ -224,7 +255,7 @@ footer b{color:var(--neon)}
 <section id="stack"><div class="wrap">
   <div class="sh"><small>03</small><h2>Stack</h2></div>
   <div class="stack">
-    <div><h3>Desenvolvimento</h3><div class="chips" style="padding:0"><span class="chip">C# / .NET 10</span><span class="chip">ASP.NET Core</span><span class="chip">Blazor</span><span class="chip">React</span><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Kotlin</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">Node.js</span><span class="chip">PowerShell</span><span class="chip">Git</span></div></div>
+    <div><h3>Desenvolvimento</h3><div class="chips" style="padding:0"><span class="chip">C# / .NET 10</span><span class="chip">ASP.NET Core</span><span class="chip">Blazor</span><span class="chip">React</span><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Kotlin</span><span class="chip">Rust</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">Node.js</span><span class="chip">PowerShell</span><span class="chip">Git</span></div></div>
     <div><h3>Banco de dados</h3><div class="chips" style="padding:0"><span class="chip">SQL Server</span><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">SQLite</span><span class="chip">Firebird</span></div></div>
     <div><h3>DevOps e infraestrutura</h3><div class="chips" style="padding:0"><span class="chip">Docker</span><span class="chip">Linux</span><span class="chip">Windows Server</span><span class="chip">Active Directory</span><span class="chip">Proxmox</span><span class="chip">Cloudflare</span><span class="chip">GitHub Actions</span><span class="chip">Zabbix</span></div></div>
     <div><h3>Sistemas e redes</h3><div class="chips" style="padding:0"><span class="chip">ERP</span><span class="chip">NF-e/NFC-e</span><span class="chip">SNGPC</span><span class="chip">MikroTik</span><span class="chip">pfSense</span><span class="chip">WireGuard</span><span class="chip">VLAN</span></div></div>
@@ -250,10 +281,11 @@ footer b{color:var(--neon)}
   <div class="contact">
     <h2>Vamos conversar?</h2>
     <p>Busco oportunidades como Analista de Sistemas, Analista de Suporte de Sistemas/ERP ou Desenvolvedor Júnior. Presencial, híbrido ou remoto.</p>
+    <p>Precisa de suporte ou de um sistema para a sua empresa? Isso é com a <a href="https://www.mysolucoesemti.com.br">M.Y Soluções em T.I</a>.</p>
     <div class="cta">
-      <a class="btn p" href="https://www.linkedin.com/in/matheuscardoso-dev">LinkedIn</a>
-      <a class="btn s" href="https://wa.me/5517936198079">WhatsApp</a>
-      <a class="btn s" href="mailto:contato@mysolucoesemti.com.br">E-mail</a>
+      <a class="btn p" href="https://wa.me/5517936198079?text=Ol%C3%A1%2C%20Matheus.%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar.">WhatsApp</a>
+      <a class="btn s" href="mailto:contato@mysolucoesemti.com.br?subject=Contato%20pelo%20portf%C3%B3lio">E-mail</a>
+      <a class="btn s" href="https://www.linkedin.com/in/matheuscardoso-dev">LinkedIn</a>
       <a class="btn s" href="https://github.com/EngMatheusCardoso">GitHub</a>
       <a class="btn s" href="https://www.instagram.com/dev_matheus.cardoso">Instagram</a>
     </div>
